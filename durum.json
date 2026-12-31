@@ -1,3 +1,11 @@
 {
-  "listRevision": 202612311611
+  "listRevision": 202612311611,
+  "release": {
+    "versionCode": 153,
+    "versionName": "1.5.1",
+    "url": "https://github.com/tahirkoca/AcIzleTV-guncelleme/releases/download/v1.5.1/AcIzleTV-1.5.1.apk",
+    "sha256": "78e79b0046cd18f3855da21874185bbd40843543fdc39695aba70061b471cd3e",
+    "size": 52276325,
+    "notes": "Kanal listesi ve uygulama artık uzaktan güncelleniyor."
+  }
 }
